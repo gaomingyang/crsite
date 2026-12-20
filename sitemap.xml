@@ -1619,6 +1619,20 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://www.canadaradios.com/station/red-fm-88-9/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/red-fm-88-9/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/red-fm-88-9/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/red-fm-88-9/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/red-fm-88-9/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/red-fm-88-9/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://www.canadaradios.com/station/chum-104-5/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/chum-104-5/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/chum-104-5/" />
@@ -1905,6 +1919,20 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://www.canadaradios.com/station/cfyx-fm-93-3-rimouski/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cfyx-fm-93-3-rimouski/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cfyx-fm-93-3-rimouski/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/cfyx-fm-93-3-rimouski/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cfyx-fm-93-3-rimouski/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cfyx-fm-93-3-rimouski/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://www.canadaradios.com/station/cbc-radio-one-edmonton/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cbc-radio-one-edmonton/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cbc-radio-one-edmonton/" />
@@ -1929,20 +1957,6 @@
 <loc>https://www.canadaradios.com/fr/station/cbc-music-halifax/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cbc-music-halifax/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cbc-music-halifax/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/station/cfyx-fm-93-3-rimouski/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cfyx-fm-93-3-rimouski/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cfyx-fm-93-3-rimouski/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/fr/station/cfyx-fm-93-3-rimouski/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cfyx-fm-93-3-rimouski/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cfyx-fm-93-3-rimouski/" />
 <lastmod>2026-12-20T00:00:00.000Z</lastmod>
 <priority>0.6</priority>
 </url>
@@ -2055,6 +2069,20 @@
 <loc>https://www.canadaradios.com/fr/station/cbc-radio-one-kingston/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cbc-radio-one-kingston/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cbc-radio-one-kingston/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/station/thaalam-fm/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/thaalam-fm/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/thaalam-fm/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/thaalam-fm/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/thaalam-fm/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/thaalam-fm/" />
 <lastmod>2026-12-20T00:00:00.000Z</lastmod>
 <priority>0.6</priority>
 </url>
@@ -2311,6 +2339,20 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://www.canadaradios.com/station/tsn-1200/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/tsn-1200/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/tsn-1200/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/tsn-1200/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/tsn-1200/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/tsn-1200/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://www.canadaradios.com/station/cbc-radio-one-victoria/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cbc-radio-one-victoria/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cbc-radio-one-victoria/" />
@@ -2447,20 +2489,6 @@
 <loc>https://www.canadaradios.com/fr/station/cism-89-3-mhz-fm/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cism-89-3-mhz-fm/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cism-89-3-mhz-fm/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/station/tsn-1200/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/tsn-1200/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/tsn-1200/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/fr/station/tsn-1200/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/tsn-1200/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/tsn-1200/" />
 <lastmod>2026-12-20T00:00:00.000Z</lastmod>
 <priority>0.6</priority>
 </url>
@@ -3269,6 +3297,20 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://www.canadaradios.com/station/zoomer-radio/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/zoomer-radio/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/zoomer-radio/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/zoomer-radio/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/zoomer-radio/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/zoomer-radio/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://www.canadaradios.com/station/kiss-west-coast/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/kiss-west-coast/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/kiss-west-coast/" />
@@ -3965,6 +4007,76 @@
 <loc>https://www.canadaradios.com/fr/station/island-radio/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/island-radio/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/island-radio/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/station/cmr-101-3/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cmr-101-3/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cmr-101-3/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/cmr-101-3/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/cmr-101-3/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/cmr-101-3/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/station/joy-1250/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/joy-1250/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/joy-1250/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/joy-1250/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/joy-1250/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/joy-1250/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/station/hot-country-88-5/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/hot-country-88-5/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/hot-country-88-5/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/hot-country-88-5/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/hot-country-88-5/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/hot-country-88-5/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/station/chto-am-1690/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/chto-am-1690/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/chto-am-1690/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/chto-am-1690/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/chto-am-1690/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/chto-am-1690/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/station/choq-fm-105-1/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/choq-fm-105-1/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/choq-fm-105-1/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/choq-fm-105-1/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/choq-fm-105-1/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/choq-fm-105-1/" />
 <lastmod>2026-12-20T00:00:00.000Z</lastmod>
 <priority>0.6</priority>
 </url>
@@ -5519,6 +5631,20 @@
 <loc>https://www.canadaradios.com/fr/station/wild-95-3/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/wild-95-3/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/wild-95-3/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/station/citm-fm-mix-98-5-fm/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/citm-fm-mix-98-5-fm/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/citm-fm-mix-98-5-fm/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/station/citm-fm-mix-98-5-fm/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/citm-fm-mix-98-5-fm/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/citm-fm-mix-98-5-fm/" />
 <lastmod>2026-12-20T00:00:00.000Z</lastmod>
 <priority>0.6</priority>
 </url>
@@ -7423,20 +7549,6 @@
 <loc>https://www.canadaradios.com/fr/station/avr-97-7/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/avr-97-7/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/avr-97-7/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/station/citm-fm-mix-98-5-fm/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/citm-fm-mix-98-5-fm/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/citm-fm-mix-98-5-fm/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/fr/station/citm-fm-mix-98-5-fm/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/station/citm-fm-mix-98-5-fm/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/station/citm-fm-mix-98-5-fm/" />
 <lastmod>2026-12-20T00:00:00.000Z</lastmod>
 <priority>0.6</priority>
 </url>
