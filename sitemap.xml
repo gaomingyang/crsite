@@ -807,30 +807,6 @@
 <priority>0.9</priority>
 </url>
 <url>
-<loc>https://www.canadaradios.com/city/saguenay/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/saguenay/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/saguenay/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans-CA" href="https://www.canadaradios.com/zh/city/saguenay/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.9</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/fr/city/saguenay/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/saguenay/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/saguenay/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans-CA" href="https://www.canadaradios.com/zh/city/saguenay/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.9</priority>
-</url>
-<url>
-<loc>https://www.canadaradios.com/zh/city/saguenay/</loc>
-<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/saguenay/" />
-<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/saguenay/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans-CA" href="https://www.canadaradios.com/zh/city/saguenay/" />
-<lastmod>2026-12-20T00:00:00.000Z</lastmod>
-<priority>0.9</priority>
-</url>
-<url>
 <loc>https://www.canadaradios.com/city/kelowna/</loc>
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/kelowna/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/kelowna/" />
@@ -899,6 +875,30 @@
 <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/hamilton/" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/hamilton/" />
 <xhtml:link rel="alternate" hreflang="zh-Hans-CA" href="https://www.canadaradios.com/zh/city/hamilton/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/city/saguenay/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/saguenay/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/saguenay/" />
+<xhtml:link rel="alternate" hreflang="zh-Hans-CA" href="https://www.canadaradios.com/zh/city/saguenay/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/fr/city/saguenay/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/saguenay/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/saguenay/" />
+<xhtml:link rel="alternate" hreflang="zh-Hans-CA" href="https://www.canadaradios.com/zh/city/saguenay/" />
+<lastmod>2026-12-20T00:00:00.000Z</lastmod>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.canadaradios.com/zh/city/saguenay/</loc>
+<xhtml:link rel="alternate" hreflang="en-CA" href="https://www.canadaradios.com/city/saguenay/" />
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.canadaradios.com/fr/city/saguenay/" />
+<xhtml:link rel="alternate" hreflang="zh-Hans-CA" href="https://www.canadaradios.com/zh/city/saguenay/" />
 <lastmod>2026-12-20T00:00:00.000Z</lastmod>
 <priority>0.9</priority>
 </url>
